@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Барсик",
+    "type": "Кіт",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaO64fyz1UwMQt3m9tXR22y51dQ6n3eQ0QGw&s"
+  },
+  {
+    "name": "Рекс",
+    "type": "Собака",
+    "photo": "https://storage-api.petstory.ru/resize/1000x1000x80/2c/a9/12/2ca9124a7497413589cb944afe57a492.jpeg"
+  },
+  {
+    "name": "Кеша",
+    "type": "Папуга",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6gl54FS-FR2YuhbgwJ-AGvevc5ymYjMTfQ&s"
+  },
+  {
+    "name": "Мурка",
+    "type": "Кіт",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdoS4oCag6L2WepHUJid04e7cBH7QBXrO-8Q&s"
+  },
+  {
+    "name": "Шарик",
+    "type": "Собака",
+    "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaioUhPRxd6fXmlFB3jZKrv_-yxhsYKrjpbg&s"
+  },
+  {
+    "name": "Хом'як",
+    "type": "Гризун",
+    "photo": "https://goodzoo.com.ua/photos/offers/1fe37b820423011eba054bf09780e3b46.jpg"
+  }
+]
